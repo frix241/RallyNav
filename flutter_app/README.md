@@ -1,33 +1,51 @@
-# RallyNav for Android
+# Android build guide
 
-[Español](#español)
+[Project README](../README.md) · [Español](#español)
 
-### Build and install
+## Prerequisites
 
-Install Flutter 3.47 (Dart 3.14, see `pubspec.yaml`), JDK 21, and Android SDK Platform 36. Run these commands from `flutter_app/`:
+- Flutter 3.47 with Dart 3.14 (see [`pubspec.yaml`](pubspec.yaml)).
+- JDK 21 and Android SDK Platform 36.
+- For installation, an emulator or a device with Android 7.0 or newer.
+
+## Build and install
+
+From the root of the clone:
 
 ```bash
+cd flutter_app
 flutter pub get
-flutter analyze
-flutter test
 flutter build apk --debug
 adb install -r build/app/outputs/flutter-apk/app-debug.apk
 ```
 
-The APK is debug-signed. Connect an Android 7.0+ device or start an emulator before running `adb install`.
+The APK is signed for testing. To try RallyNav without building it, download the preview APK from [GitHub Releases](https://github.com/frix241/RallyNav/releases).
 
-### Navigation
+## Run the checks
 
-Use GPS or choose a start and destination. After calculating the route, start navigation to see upcoming maneuvers and hear the co-driver. You can also import a GPX file, reopen a saved route offline, or download a map area before driving. Spoken directions require an Android text-to-speech engine with the selected language.
+From `flutter_app/`, after installing the dependencies:
+
+```bash
+flutter analyze
+flutter test
+```
+
+If the co-driver is silent, check that the Android text-to-speech engine has a voice for the selected language.
+
+---
 
 ## Español
 
-### Compilar e instalar
+### Requisitos
 
-Instala Flutter 3.47 (Dart 3.14, ver `pubspec.yaml`), JDK 21 y Android SDK Platform 36. Ejecuta los comandos de [compilación e instalación](#build-and-install) desde `flutter_app/`.
+- Flutter 3.47 con Dart 3.14 (ver [`pubspec.yaml`](pubspec.yaml)).
+- JDK 21 y Android SDK Platform 36.
+- Para instalar, un emulador o dispositivo con Android 7.0 o posterior.
 
-El APK usa la firma de depuración. Conecta un dispositivo con Android 7.0 o superior, o inicia un emulador antes de usar `adb install`.
+### Compilar y probar
 
-### Navegación
+Ejecuta los [comandos de compilación](#build-and-install) desde la raíz de la copia del repositorio y los [comandos de verificación](#run-the-checks) desde `flutter_app/`.
 
-Usa el GPS o elige un origen y un destino. Tras calcular la ruta, inicia la navegación para ver las próximas maniobras y escuchar al copiloto. También puedes importar un GPX, volver a abrir una ruta guardada sin conexión o descargar un área del mapa antes de conducir. Las indicaciones habladas requieren un motor de texto a voz de Android con el idioma elegido.
+El APK usa una firma de prueba. Si prefieres probar RallyNav sin compilarlo, descarga el APK en [GitHub Releases](https://github.com/frix241/RallyNav/releases).
+
+Si no se escucha al copiloto, comprueba que el motor de texto a voz de Android tenga una voz para el idioma elegido.
