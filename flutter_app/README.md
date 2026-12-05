@@ -19,7 +19,7 @@ flutter build apk --debug
 adb install -r build/app/outputs/flutter-apk/app-debug.apk
 ```
 
-The APK is signed for testing. To try RallyNav without building it, download the preview APK from [GitHub Releases](https://github.com/frix241/RallyNav/releases).
+The APK is signed for testing. To try RallyNav without building it, [download the preview APK](../README.md#get-the-preview-apk).
 
 ## Run the checks
 
@@ -46,6 +46,6 @@ If the co-driver is silent, check that the Android text-to-speech engine has a v
 
 Ejecuta los [comandos de compilación](#build-and-install) desde la raíz de la copia del repositorio y los [comandos de verificación](#run-the-checks) desde `flutter_app/`.
 
-El APK usa una firma de prueba. Si prefieres probar RallyNav sin compilarlo, descarga el APK en [GitHub Releases](https://github.com/frix241/RallyNav/releases).
+El APK usa una firma de prueba. Si prefieres probar RallyNav sin compilarlo, [descarga el APK de prueba](../README.md#descargar-el-apk-de-prueba).
 
 Si no se escucha al copiloto, comprueba que el motor de texto a voz de Android tenga una voz para el idioma elegido.

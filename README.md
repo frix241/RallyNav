@@ -7,7 +7,7 @@
 <p align="center">Open-source GPS navigation for Android with rally-style co-driver calls.</p>
 
 <p align="center">
-  <a href="https://github.com/frix241/RallyNav/releases">Download APK</a> ·
+  <a href="#get-the-preview-apk">Download APK</a> ·
   <a href="flutter_app/README.md">Build from source</a> ·
   <a href="LICENSE">Apache-2.0</a> ·
   <a href="#español">Español</a>
@@ -24,11 +24,22 @@ RallyNav reads the shape of the road to generate pace notes. It combines those n
 
 ## Get started
 
-1. Open [GitHub Releases](https://github.com/frix241/RallyNav/releases) and download the preview APK on Android 7.0 or newer. It is a test build, not a Play Store release.
+1. [Download the preview APK](#get-the-preview-apk) and install it on Android 7.0 or newer.
 2. Choose a start and destination, or import a GPX file.
 3. Start navigation to see maneuver cards and hear the co-driver.
 
 To build, test, or install with `adb`, follow the [Android build guide](flutter_app/README.md).
+
+### Get the preview APK
+
+Download the universal APK directly from [GitHub Releases](https://github.com/frix241/RallyNav/releases/tag/v1.0.0-preview.1), or pull the same APK from [GitHub Packages](https://github.com/frix241/RallyNav/pkgs/container/rallynav) with [ORAS](https://oras.land/docs/installation/):
+
+```bash
+oras pull ghcr.io/frix241/rallynav:1.0.0-preview.1
+sha256sum -c RallyNav-1.0.0-preview.1.apk.sha256
+```
+
+Copy the `.apk` to your device and open it. This is a test build signed with a debug key, not a Play Store release.
 
 ## Contribute
 
@@ -47,7 +58,7 @@ Original code and assets are under [Apache-2.0](LICENSE). See the [third-party n
 
 Navegación GPS de código abierto para Android con notas de copiloto al estilo rally. RallyNav analiza la forma de la carretera para avisarte de las curvas que vienen, además de darte las indicaciones habituales de giro.
 
-**[Descargar APK](https://github.com/frix241/RallyNav/releases)** · [Compilar desde el código](flutter_app/README.md#español) · [Licencia Apache-2.0](LICENSE)
+**[Descargar APK](#descargar-el-apk-de-prueba)** · [Compilar desde el código](flutter_app/README.md#español) · [Licencia Apache-2.0](LICENSE)
 
 ### Qué incluye
 
@@ -58,9 +69,13 @@ Navegación GPS de código abierto para Android con notas de copiloto al estilo 
 
 ### Cómo empezar
 
-1. Descarga el APK de prueba de [GitHub Releases](https://github.com/frix241/RallyNav/releases) en Android 7.0 o posterior. No es una versión de Play Store.
+1. [Descarga el APK de prueba](#descargar-el-apk-de-prueba) e instálalo en Android 7.0 o posterior.
 2. Elige un origen y un destino, o importa un GPX.
 3. Inicia la navegación para ver las maniobras y escuchar al copiloto.
+
+### Descargar el APK de prueba
+
+Descarga el APK universal directamente desde [GitHub Releases](https://github.com/frix241/RallyNav/releases/tag/v1.0.0-preview.1) o usa los [comandos de descarga y verificación](#get-the-preview-apk) para obtener el mismo archivo desde [GitHub Packages](https://github.com/frix241/RallyNav/pkgs/container/rallynav). Copia el `.apk` a tu dispositivo y ábrelo. Es una compilación de prueba con firma de depuración, no una versión de Play Store.
 
 ### Contribuciones
 
