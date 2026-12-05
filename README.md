@@ -18,10 +18,10 @@ RallyNav combines turn-by-turn GPS directions with rally-style pace notes. It re
 
 ## Screenshots
 
-An imported GPX route and the 3D vehicle picker, captured from the Android preview.
+The default map screen and the 3D vehicle picker, captured from the Android preview.
 
 <p align="center">
-  <img src="docs/screenshots/navigation.webp" width="280" alt="Imported GPX route on the map, ready to start">
+  <img src="docs/screenshots/navigation.webp" width="280" alt="RallyNav home screen with the map and origin and destination controls, before choosing a route">
   <img src="docs/screenshots/garage.webp" width="280" alt="RallyNav garage for choosing the vehicle marker">
 </p>
 
