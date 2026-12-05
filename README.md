@@ -9,13 +9,23 @@
 <p align="center">
   <a href="#get-the-preview-apk">Download APK</a> ·
   <a href="flutter_app/README.md">Build from source</a> ·
+  <a href="#screenshots">Screenshots</a> ·
   <a href="LICENSE">Apache-2.0</a> ·
   <a href="#español">Español</a>
 </p>
 
-## What RallyNav does
+RallyNav combines turn-by-turn GPS directions with rally-style pace notes. It reads the shape of the road to call out upcoming bends, not just the next turn.
 
-RallyNav reads the shape of the road to generate pace notes. It combines those notes with regular turn-by-turn directions, so you can hear what kind of bend is coming as well as where to turn.
+## Screenshots
+
+An imported GPX route and the 3D vehicle picker, captured from the Android preview.
+
+<p align="center">
+  <img src="docs/screenshots/navigation.webp" width="280" alt="Imported GPX route on the map, ready to start">
+  <img src="docs/screenshots/garage.webp" width="280" alt="RallyNav garage for choosing the vehicle marker">
+</p>
+
+## What you can do
 
 - **Co-driver:** spoken directions and on-screen maneuver cards.
 - **Plan and revisit:** choose a start and destination, import a GPX route, or reopen a saved route offline.
@@ -39,18 +49,20 @@ oras pull ghcr.io/frix241/rallynav:1.0.0-preview.1
 sha256sum -c RallyNav-1.0.0-preview.1.apk.sha256
 ```
 
-Copy the `.apk` to your device and open it. This is a test build signed with a debug key, not a Play Store release.
+Open the downloaded `.apk` on your Android device to install it.
 
-## Contribute
+> [!NOTE]
+> The preview uses an Android debug key. It is not a Play Store release.
 
-- [Report a bug or suggest a feature](https://github.com/frix241/RallyNav/issues). For navigation reports, share sample coordinates or GPX files that do not reveal private locations.
-- [Browse the app](flutter_app/lib), the [route and pace-note engine](core), or the [Android audio integration](platform/audio) before opening a pull request.
+## Development
 
-## Data and licensing
+Start with the [Android build guide](flutter_app/README.md). For navigation reports, [open an issue](https://github.com/frix241/RallyNav/issues) with example coordinates or a GPX file that does not reveal private locations.
+
+## Map data and privacy
 
 Route requests send coordinates to the public [OSRM](https://project-osrm.org/) server. Map tiles and fonts come from [OpenFreeMap](https://openfreemap.org/). Place search, speech recognition, and text-to-speech use Android services; offline availability depends on the device and provider. Trip history is stored on the device.
 
-Original code and assets are under [Apache-2.0](LICENSE). See the [third-party notices](THIRD_PARTY_NOTICES.md) for vehicle renders, icons, and map attribution.
+See the [third-party notices](THIRD_PARTY_NOTICES.md) for map attribution, vehicle renders, and icons.
 
 ---
 
@@ -58,7 +70,7 @@ Original code and assets are under [Apache-2.0](LICENSE). See the [third-party n
 
 Navegación GPS de código abierto para Android con notas de copiloto al estilo rally. RallyNav analiza la forma de la carretera para avisarte de las curvas que vienen, además de darte las indicaciones habituales de giro.
 
-**[Descargar APK](#descargar-el-apk-de-prueba)** · [Compilar desde el código](flutter_app/README.md#español) · [Licencia Apache-2.0](LICENSE)
+**[Descargar APK](#descargar-el-apk-de-prueba)** · [Capturas](#screenshots) · [Compilar desde el código](flutter_app/README.md#español) · [Licencia Apache-2.0](LICENSE)
 
 ### Qué incluye
 
@@ -77,12 +89,12 @@ Navegación GPS de código abierto para Android con notas de copiloto al estilo 
 
 Descarga el APK universal directamente desde [GitHub Releases](https://github.com/frix241/RallyNav/releases/tag/v1.0.0-preview.1) o usa los [comandos de descarga y verificación](#get-the-preview-apk) para obtener el mismo archivo desde [GitHub Packages](https://github.com/frix241/RallyNav/pkgs/container/rallynav). Copia el `.apk` a tu dispositivo y ábrelo. Es una compilación de prueba con firma de depuración, no una versión de Play Store.
 
-### Contribuciones
+### Desarrollo
 
-Abre un [issue](https://github.com/frix241/RallyNav/issues) para reportar un problema o proponer una mejora. Si compartes un GPX o coordenadas, usa datos de ejemplo que no revelen ubicaciones privadas. La [guía de Android](flutter_app/README.md#español) explica cómo compilar y ejecutar las pruebas.
+La [guía de Android](flutter_app/README.md#español) explica cómo compilar y ejecutar las pruebas. Si [reportas un problema](https://github.com/frix241/RallyNav/issues), usa coordenadas o archivos GPX de ejemplo que no revelen ubicaciones privadas.
 
-### Datos y licencias
+### Datos del mapa y privacidad
 
 Las solicitudes de ruta envían coordenadas al servidor público de [OSRM](https://project-osrm.org/). Las teselas y fuentes del mapa vienen de [OpenFreeMap](https://openfreemap.org/). La búsqueda de lugares, el reconocimiento de voz y la lectura de indicaciones usan servicios de Android; su disponibilidad sin conexión depende del dispositivo y del proveedor. El historial de viajes se guarda en el dispositivo.
 
-El código y los recursos originales están bajo [Apache-2.0](LICENSE). Los modelos de vehículos, iconos y mapas tienen sus propios [créditos y condiciones](THIRD_PARTY_NOTICES.md#español).
+Consulta los [créditos de terceros](THIRD_PARTY_NOTICES.md#español) para los mapas, modelos de vehículos e iconos.
