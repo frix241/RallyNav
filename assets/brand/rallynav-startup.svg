@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 208" role="img" aria-labelledby="title">
+  <title id="title">RallyNav</title>
+  <rect width="256" height="208" rx="24" fill="#15181B"/>
+  <desc>Marca de RallyNav al final de la animación en el tema oscuro.</desc>
+  <rect x="68" y="16" width="120" height="112" rx="32" fill="#ACD2C5"/>
+  <path transform="translate(128 72) scale(1.32) translate(-49 -31)" fill="#143C34"
+    d="M18 50 L34 20 Q39 11 49 11 H56 L50 21 H47 Q43 21 41 25 L33 40 H46 L55 25 H62 Q68 25 71 31 L81 50 H68 L61 37 L53 50 Z"/>
+  <text x="128" y="176" text-anchor="middle" fill="#E3E2E6" font-family="Roboto, DejaVu Sans, sans-serif" font-size="34" font-style="italic" font-weight="800">RallyNav</text>
+</svg>

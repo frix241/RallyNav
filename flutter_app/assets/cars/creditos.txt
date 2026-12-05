@@ -1,0 +1,10 @@
+# Vehicle model credits / Créditos de los modelos de vehículos
+
+Map markers and garage portraits were rendered in Blender from the models linked below. Changes include geometry simplification, adjusted proportions, lighting, paint, and wheels.
+
+Los marcadores y retratos del garaje se renderizaron en Blender a partir de los modelos enlazados abajo. Las adaptaciones incluyen reducción de geometría, ajustes de proporciones, iluminación, pintura y llantas.
+
+- **1995_mitsubishi_lancer_evolution_iii_gsr_edition** por 007 (https://sketchfab.com/tangwang920). CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). Fuente: https://sketchfab.com/3d-models/1995-mitsubishi-lancer-evolution-iii-gsr-edition-08bcb49f821c4e1183476b4dc165aa0a
+- **Mazda rx-7** por danok98 (https://sketchfab.com/danok98). CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). Fuente: https://sketchfab.com/3d-models/mazda-rx-7-d9f736f66ee24544bec4326ee9b135b9
+- **Nissan Silvia K's DIA Selection (S13)** por GT Cars: Hyperspeed (https://sketchfab.com/Car2022). CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). Fuente: https://sketchfab.com/3d-models/nissan-silvia-ks-dia-selection-s13-1316475b0ebb4add8b91409986647a1c
+- **Toyota AE86 Sprinter Trueno Zenki** por Martin Trafas (https://sketchfab.com/Bexxie). CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/). Fuente: https://sketchfab.com/3d-models/toyota-ae86-sprinter-trueno-zenki-a5737bf3cc9b4179a6e5ebe173ff70d9
